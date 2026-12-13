@@ -1,9 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  // 情况一：绑定了自己的域名 → 直接填你的域名，不需要 base
-  // 情况二：只用 GitHub Pages 默认地址（https://用户名.github.io/仓库名）→
-  //   site 填 'https://用户名.github.io'，并把 base 改成 '/仓库名'
-  site: 'https://friedmk.com',
-  // base: '/blog',
+  // 用户站点（fried-mk.github.io）部署在根路径，无需 base
+  // 以后绑定自己的域名时，改成你的域名即可，如 'https://friedmk.com'
+  site: 'https://fried-mk.github.io',
 });
