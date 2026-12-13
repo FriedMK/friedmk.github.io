@@ -1,0 +1,19 @@
+---
+const { pathname } = Astro.url;
+const isActive = (href: string) =>
+  href === '/' ? pathname === '/' : pathname.startsWith(href);
+---
+<header class="site-header">
+  <div class="inner">
+    <a href="/" class="brand">
+      <img src="/favicon.svg" alt="FriedMK" />
+      <span>FriedMK</span>
+    </a>
+    <nav class="site-nav">
+      <a href="/" class={isActive('/') ? 'active' : ''}>index</a>
+      <a href="/blog" class={isActive('/blog') ? 'active' : ''}>blog</a>
+      <a href="/about" class={isActive('/about') ? 'active' : ''}>about</a>
+      <a href="/contact" class={isActive('/contact') ? 'active' : ''}>contact</a>
+    </nav>
+  </div>
+</header>

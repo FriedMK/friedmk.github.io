@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+const fmt = (d: Date) =>
+  d.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' });
+---
+<Base title="Blog | FriedMK" description="FriedMK 的博客文章：量化研究、技术与编程、随笔与思考。">
+  <h1>blog</h1>
+  <p style="color: var(--muted)">
+    共 {posts.length} 篇。中英混写，想到什么写什么。
+  </p>
+  <ul class="post-list">
+    {posts.map((post) => (
+      <li>
+        <div class="post-title">
+          <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+        </div>
+        <div class="post-meta">
+          <span>{fmt(post.data.pubDate)}</span>
+          <span>{post.data.lang === 'en' ? 'EN' : '中文'}</span>
+          {post.data.tags.map((t) => <span class="tag">{t}</span>)}
+        </div>
+      </li>
+    ))}
+  </ul>
+</Base>
