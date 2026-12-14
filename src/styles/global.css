@@ -239,19 +239,33 @@ hr {
   margin: 2.5rem 0;
 }
 
-/* home */
-.home-greeting {
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
+/* resume-style homepage tables */
+.info-table,
+.exp-table {
+  border: none;
+  margin: 1rem 0;
 }
 
-.home-list {
-  padding-left: 1.2rem;
+.info-table th,
+.info-table td,
+.exp-table th,
+.exp-table td {
+  border: none;
+  background: none;
+  padding: 0.35rem 0.9rem 0.35rem 0;
+  vertical-align: top;
+  text-align: left;
 }
 
-.home-list li {
-  margin: 0.25rem 0;
+.info-table th {
+  font-weight: 600;
+  white-space: nowrap;
+  width: 9.5rem;
+}
+
+.exp-table td:first-child {
+  white-space: nowrap;
+  color: var(--muted);
 }
 
 .back-link {

@@ -1,40 +1,48 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="FriedMK">
-  <p class="home-greeting">hi! 我是 FriedMK</p>
+<Base title="FriedMK · 侯将超">
+  <h1>FriedMK&nbsp;&nbsp;侯将超</h1>
 
   <p>
-    我的目标是理解市场，也理解自己。
+    Welcome to my homepage. 我现就读于清华大学求真书院，曾在交叉科技担任量化交易算法研究员（实习），
+    做过加密货币的统计截面中性策略。我关注市场微观结构与散户行为，其余时间写 Python，把想法写下来。
   </p>
 
   <p>
-    目前主要做量化因子研究：加密货币市场的散户行为、持仓状态与可交易性验证，以及
-    A 股集合竞价的价格形成。其余时间写 Python、读论文、把想法写下来。
+    <a href="/blog">Essays</a>&nbsp;&nbsp;&nbsp;<a href="/blog">中文博客入口</a>
   </p>
 
-  <h2>我相信的一些事</h2>
-  <ul class="home-list">
-    <li>把想法写下来 —— 写作即思考</li>
-    <li>先让它能跑，再让它优雅</li>
-    <li>净值曲线不会撒谎，但它经常迟到</li>
-    <li>长期主义是可以练习的</li>
-    <li>一切皆可 figureoutable，和朋友一起</li>
-  </ul>
+  <h2>About Me</h2>
+  <table class="info-table">
+    <tr><th>Position:</th><td>清华大学求真书院 · 本科在读</td></tr>
+    <tr><th>Location:</th><td>北京</td></tr>
+    <tr><th>Hometown:</th><td>浙江</td></tr>
+    <tr><th>Human Languages:</th><td>中文（母语）、English</td></tr>
+    <tr><th>Computer Languages:</th><td>Python, pandas, matplotlib, SQL, Bash</td></tr>
+    <tr><th>Email:</th><td><a href="mailto:hello@friedmk.com">hello@friedmk.com</a></td></tr>
+  </table>
 
-  <h2>我喜欢的东西</h2>
-  <ul class="home-list">
-    <li>pandas、matplotlib、干净的数据、能复现的实验</li>
-    <li>命令行、白板、把复杂系统拆成小块</li>
-    <li>冷启动的清晨、serendipity、遇到同路的人</li>
-  </ul>
+  <h2>Work Experience</h2>
+  <table class="exp-table">
+    <tr><td>2026–</td><td>交叉科技，量化交易算法研究</td><td>算法研究员（实习）</td></tr>
+    <tr><td>2025–</td><td>加密货币统计截面中性策略（因子研究、回测与可交易性验证）</td><td>Independent Research</td></tr>
+  </table>
 
-  <h2>我不太喜欢的东西</h2>
-  <ul class="home-list">
-    <li>过拟合，以及所有假装没过拟合的人</li>
-  </ul>
+  <h2>Education</h2>
+  <table class="exp-table">
+    <tr><td>2024–</td><td>清华大学求真书院</td><td>本科在读</td></tr>
+  </table>
 
-  <p style="margin-top: 2.5rem">
-    我喜欢交朋友，也回消息。<a href="/contact">欢迎写信给我</a>（邮件最好用）。
+  <h2>Awards</h2>
+  <table class="exp-table">
+    <tr><td>2024</td><td>全国高中数学联赛浙江赛区一等奖</td><td></td></tr>
+  </table>
+
+  <h2>Research</h2>
+  <p>
+    我的研究兴趣是市场微观结构与统计套利：为什么散户的系统性偏差可以被度量，
+    截面信号在扣除成本之后是否仍然可交易。相关想法会整理成文章发在
+    <a href="/blog">博客</a>里。
   </p>
 </Base>
