@@ -137,8 +137,8 @@ $$\nabla_\theta J(\theta) = \mathbb{E}_{\pi_\theta} \left[ \nabla_\theta \log \p
 
 ## 参考
 
-- Sutton & Barto, *Reinforcement Learning: An Introduction* (2nd ed.)
-- Mnih et al., *Human-level control through deep reinforcement learning*, Nature 2015
-- Schulman et al., *Proximal Policy Optimization Algorithms*, 2017
-- Shao et al., *DeepSeekMath: Pushing the Limits of Mathematical Reasoning*, 2024
-- OpenAI, *Spinning Up in Deep RL*
+- Sutton & Barto, *[Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html)* (2nd ed.)
+- Mnih et al., *[Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236)*, Nature 2015
+- Schulman et al., *[Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347)*, 2017
+- Shao et al., *[DeepSeekMath: Pushing the Limits of Mathematical Reasoning](https://arxiv.org/abs/2402.03300)*, 2024
+- OpenAI, *[Spinning Up in Deep RL](https://spinningup.openai.com/)*
