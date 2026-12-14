@@ -273,3 +273,26 @@ hr {
   margin-top: 3rem;
   display: inline-block;
 }
+
+/* contact icons */
+.contact-icons {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+.icon-link {
+  display: inline-flex;
+  color: var(--muted);
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.icon-link:hover {
+  color: var(--text);
+  transform: translateY(-2px);
+}
+
+.icon-link svg {
+  width: 30px;
+  height: 30px;
+}
